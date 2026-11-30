@@ -1,0 +1,40 @@
+{
+  "$schema": "https://yjmm10.github.io/project.schema.json",
+  "id": "xhs-trends",
+  "name": {
+    "en": "xhs-trends",
+    "zh": "xhs-trends"
+  },
+  "tagline": {
+    "en": "Xiaohongshu ecosystem data radar: daily automated tracking of official chart trends",
+    "zh": "小红书生态数据雷达：每日自动追踪官方榜单趋势"
+  },
+  "description": {
+    "en": "**Crawls daily and archives full snapshots**, visualizing inclusion trends across the REDSKILL skill chart × Vibe mini-tool chart; three sections — Overview / SKILL / Mini-tools — plus **one-click shareable data cards**.",
+    "zh": "每日**自动抓取并全量快照存档**，将 REDSKILL 技能榜 × Vibe 小工具榜的收录趋势可视化；设总览 / SKILL / 小工具三大板块，支持**一键生成数据分享卡片**。"
+  },
+  "status": "released",
+  "category": {
+    "en": "Data App",
+    "zh": "数据应用"
+  },
+  "tags": [
+    {
+      "en": "Data visualization",
+      "zh": "数据可视化"
+    },
+    {
+      "en": "Xiaohongshu",
+      "zh": "小红书"
+    },
+    {
+      "en": "Automated collection",
+      "zh": "自动化采集"
+    }
+  ],
+  "links": {
+    "site": "https://yjmm10.github.io/xhs-trends/",
+    "github": "https://github.com/yjmm10/xhs-trends"
+  },
+  "launched": "2026-11"
+}
