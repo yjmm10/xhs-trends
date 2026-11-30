@@ -687,6 +687,19 @@ export default function App() {
               xhs-trends · 小红书生态最硬核的开源数据雷达：REDSKILL 技能榜 × Vibe 小工具榜每日自动追踪、
               全量快照存档，收录趋势与榜单起伏一屏尽览，还能一键生成刷屏级数据分享卡片。
             </p>
+            <div className="about-links">
+              <a
+                className="about-link"
+                href="https://www.xiaohongshu.com/user/profile/5be3d71651783a692218e19e"
+                target="_blank"
+                rel="noreferrer"
+              >
+                ◉ 小红书主页 ↗
+              </a>
+              <a className="about-link" href="https://github.com/yjmm10" target="_blank" rel="noreferrer">
+                ⑂ GitHub / yjmm10 ↗
+              </a>
+            </div>
             <div className="about-qr-row">
               <div className="about-qr-card">
                 <span className="about-qr-badge">WECHAT · 加好友</span>
@@ -715,6 +728,22 @@ export default function App() {
           </div>
         )}
       </div>
+
+      <footer className="site-footer">
+        <a
+          href="https://www.xiaohongshu.com/user/profile/5be3d71651783a692218e19e"
+          target="_blank"
+          rel="noreferrer"
+        >
+          ◉ 小红书 @yjmm10 ↗
+        </a>
+        <span className="site-footer-sep">·</span>
+        <a href="https://github.com/yjmm10" target="_blank" rel="noreferrer">
+          ⑂ GitHub / yjmm10 ↗
+        </a>
+        <span className="site-footer-sep">·</span>
+        <span className="site-footer-brand">xhs-trends</span>
+      </footer>
 
       <ShareModal
         open={shareOpen}

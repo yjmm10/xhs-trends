@@ -90,3 +90,9 @@ docs/superpowers/    # 设计文档与实施计划（含两轮方向修正补记
 - 官方 data.json 若字段变更，`collect` 校验会拒绝落盘并报错——需跟进适配。
 - 官方数据更新节奏决定快照日期间隔，趋势曲线 x 轴为官方 `dataDate`。
 - 小工具榜接口需要登录 Cookie（环境变量 `XHS_COOKIE`，GitHub Actions 用 `secrets.XHS_COOKIE`）；未配置时该板块展示空态，不影响 SKILL 采集与部署。
+
+## 作者
+
+- 小红书：[@yjmm10](https://www.xiaohongshu.com/user/profile/5be3d71651783a692218e19e)
+- GitHub：[@yjmm10](https://github.com/yjmm10)
+- 站点：<https://yjmm10.github.io/xhs-trends/>

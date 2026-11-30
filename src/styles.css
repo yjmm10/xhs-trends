@@ -1931,6 +1931,33 @@ a.cat-item-name:hover {
   border-color: rgba(34, 211, 238, 0.8);
   box-shadow: 0 0 18px rgba(34, 211, 238, 0.25);
 }
+/* 全站页脚：作者链接 */
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 22px 0 30px;
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: 1px;
+  border-top: 1px solid rgba(34, 211, 238, 0.12);
+}
+.site-footer a {
+  color: rgba(196, 207, 226, 0.72);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.site-footer a:hover {
+  color: #7ef0ff;
+}
+.site-footer-sep {
+  color: rgba(125, 139, 168, 0.4);
+}
+.site-footer-brand {
+  color: rgba(125, 139, 168, 0.55);
+}
 .snap-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
