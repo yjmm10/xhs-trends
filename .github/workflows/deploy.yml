@@ -56,6 +56,9 @@ jobs:
             git push
           fi
 
+      - name: Include project.json (homepage federation source)
+        run: cp project.json dist/
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
