@@ -94,5 +94,5 @@ docs/superpowers/    # 设计文档与实施计划（含两轮方向修正补记
 ## 作者
 
 - 小红书：[@yjmm10](https://www.xiaohongshu.com/user/profile/5be3d71651783a692218e19e)
-- GitHub：[@yjmm10](https://github.com/yjmm10)
-- 站点：<https://yjmm10.github.io/xhs-trends/>
+- GitHub：[@yjmm10](https://github.com/lucas4ai)
+- 站点：<https://lucas4ai.github.io/xhs-trends/>
