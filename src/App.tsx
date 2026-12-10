@@ -696,8 +696,8 @@ export default function App() {
               >
                 ◉ 小红书主页 ↗
               </a>
-              <a className="about-link" href="https://github.com/yjmm10" target="_blank" rel="noreferrer">
-                ⑂ GitHub / yjmm10 ↗
+              <a className="about-link" href="https://github.com/lucas4ai" target="_blank" rel="noreferrer">
+                ⑂ GitHub / lucas4ai ↗
               </a>
             </div>
             <div className="about-qr-row">
@@ -721,8 +721,8 @@ export default function App() {
               >
                 ◉ 小红书主页 ↗
               </a>
-              <a className="about-link" href="https://github.com/yjmm10" target="_blank" rel="noreferrer">
-                ⑂ GitHub / yjmm10 ↗
+              <a className="about-link" href="https://github.com/lucas4ai" target="_blank" rel="noreferrer">
+                ⑂ GitHub / lucas4ai ↗
               </a>
             </div>
           </div>
@@ -738,8 +738,8 @@ export default function App() {
           ◉ 小红书 @yjmm10 ↗
         </a>
         <span className="site-footer-sep">·</span>
-        <a href="https://github.com/yjmm10" target="_blank" rel="noreferrer">
-          ⑂ GitHub / yjmm10 ↗
+        <a href="https://github.com/lucas4ai" target="_blank" rel="noreferrer">
+          ⑂ GitHub / lucas4ai ↗
         </a>
         <span className="site-footer-sep">·</span>
         <span className="site-footer-brand">xhs-trends</span>
