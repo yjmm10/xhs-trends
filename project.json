@@ -1,5 +1,5 @@
 {
-  "$schema": "https://yjmm10.github.io/project.schema.json",
+  "$schema": "https://lucas4ai.github.io/project.schema.json",
   "id": "xhs-trends",
   "name": {
     "en": "xhs-trends",
@@ -33,10 +33,10 @@
     }
   ],
   "links": {
-    "site": "https://yjmm10.github.io/xhs-trends/",
+    "site": "https://lucas4ai.github.io/xhs-trends/",
     "github": "https://github.com/yjmm10/xhs-trends"
   },
   "launched": "2026-11",
-  "logo": "https://raw.githubusercontent.com/yjmm10/xhs-trends/main/assets/logo.svg",
-  "image": "https://raw.githubusercontent.com/yjmm10/xhs-trends/main/assets/cover.png"
+  "logo": "https://raw.githubusercontent.com/lucas4ai/xhs-trends/main/assets/logo.svg",
+  "image": "https://raw.githubusercontent.com/lucas4ai/xhs-trends/main/assets/cover.png"
 }
